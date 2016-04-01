@@ -1,4 +1,4 @@
-# Tutorial Androida
+# Android dla gimnazjalistów
 
 ## Przygotowanie
 1. Instalacja Android Studio (http://developer.android.com/sdk/installing/index.html?pkg=studio.)
