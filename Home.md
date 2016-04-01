@@ -37,7 +37,7 @@
 * W pliku activity_main.xml poniżej istniejącego elementu TextView dodaj następujący kod:
 ```xml
         <Button
-            android:layout_width="0dp"
+            android:layout_width="30dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
             android:textSize="30sp"/>
@@ -54,3 +54,27 @@
 * Dodaj analogiczne przyciski dla pozostałych cyfr
 
 Uruchom aplikację i sprawdź efekt. Możemy zauważyć przyciski, które chcieliśmy, ale wygląd naszej aplikacji pozostawia wiele do życzenia. Aby poukładać przyciski i tekst w jakąś bardziej sensowną strukturę wizualną użyjemy Layoutów.
+
+* Na początek ułóżmy wszystkie przyciski w jednej linii, za pomocą jednego elementu LinearLayout, w którym umieścimy przyciski:
+```xml
+<LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+        <Button
+               (...)/>
+        <Button
+               (...)/>
+         (...)
+</LinearLayout>
+```
+
+* Żeby każdy przycisk był tej samej szerokości ustawmy im atrybut android:layout_width="0dp". Dzięki umieszczeniu przycisków w elemencie LinearLayout ich szerokość będzie autodopasowana.
+
+* Kolejnym problemem jest to, że przyciski przesłaniają nam pole tekstowe. Aby temu zaradzić dodajmy do layoutu atrybut mówiący o tym, że wszystko co się w nim znajduje ma być umieszczone pod naszym polem tekstowym:
+```xml
+<LinearLayout
+        (...)
+        android:layout_below="@+id/txtScreen"
+        (...)>
+```
