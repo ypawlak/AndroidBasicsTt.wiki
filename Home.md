@@ -78,3 +78,5 @@ Uruchom aplikację i sprawdź efekt. Możemy zauważyć przyciski, które chciel
         android:layout_below="@+id/txtScreen"
         (...)>
 ```
+
+* Aplikacja nadal wygląda jednak źle, ponieważ przyciski są zbyt wąskie i zbyt długie. Należałoby podzielić je na rzędy. Czy można to zrobić za pomocą elementu(ów) LinearLayout?
