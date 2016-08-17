@@ -1,5 +1,4 @@
-# Android dla gimnazjalistów
-
+# Android dla początkujących
 ## Przygotowanie
 1. Instalacja Android Studio (http://developer.android.com/sdk/installing/index.html?pkg=studio.)
 2. Podłączenie telefonu w trybie debugowania USB i dodanie urządzenia do Android Studio
