@@ -32,6 +32,8 @@
         android:typeface="serif"/>
 ```
 
+[.dp, .sp, .px?  - wyjaśnienie dla ciekawskich](http://example.com)
+
 ### Wyświetlanie przycisków i layoutowanie
 * W pliku activity_main.xml poniżej istniejącego elementu TextView dodaj następujący kod:
 ```xml
