@@ -32,7 +32,7 @@
         android:typeface="serif"/>
 ```
 
-.dp, .sp, .px?  - [wyjaśnienie dla ciekawskich](http://stackoverflow.com/questions/2025282/what-is-the-difference-between-px-dp-dip-and-sp-on-android)
+dp, sp, px?  - [wyjaśnienie dla ciekawskich](http://stackoverflow.com/questions/2025282/what-is-the-difference-between-px-dp-dip-and-sp-on-android)
 
 ### Wyświetlanie przycisków i layoutowanie
 * W pliku activity_main.xml poniżej istniejącego elementu TextView dodaj następujący kod:
