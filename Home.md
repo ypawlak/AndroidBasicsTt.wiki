@@ -2,7 +2,7 @@
 ## Przygotowanie
 [[Przygotowanie|Przygotowanie]]
 
-## Podstawy
+## Podstawy - tworzenie widoku
 
 ### Wyświetlanie tekstu
 * W pliku activity_main.xml w miejsce istniejącego TextView dodaj następujący kod:
